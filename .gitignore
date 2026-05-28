@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Large Model Weights (YOLO & PyTorch caches)
+*.pt
+*.pth
+.cache/
+
+# Media files (Your test videos and generated outputs)
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Environment/OS specific files
+.DS_Store
+.venv/
+env/
